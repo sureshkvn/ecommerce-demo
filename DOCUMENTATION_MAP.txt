@@ -1,0 +1,98 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                  ECOMMERCE SEMANTIC QUERY DEMO - DOCUMENTATION MAP           ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+DECISION TREE: Which file should I read?
+
+┌─ I want to...
+│
+├─ 🚀 RUN THE DEMO NOW
+│  └─→ START_HERE.md (30 sec read)
+│      └─→ ./setup.sh (run once)
+│          └─→ ./start-demo.sh (start demo)
+│
+├─ 📊 UNDERSTAND WHAT THIS IS
+│  └─→ PROJECT_SUMMARY.md (5 min read)
+│      ├─ What's included
+│      ├─ Key features
+│      ├─ Sample data
+│      └─ Elevator pitch
+│
+├─ 🎤 PRESENT THIS DEMO
+│  └─→ DEMO_GUIDE.md (15 min read)
+│      ├─ Presentation flow
+│      ├─ Talking points
+│      ├─ Expected questions
+│      └─ Demo variations
+│
+├─ 🔧 SET IT UP STEP BY STEP
+│  └─→ QUICKSTART.md (quick reference)
+│      ├─ Prerequisites checklist
+│      ├─ Installation steps
+│      ├─ Troubleshooting
+│      └─ Success metrics
+│
+├─ 🏗️ UNDERSTAND THE ARCHITECTURE
+│  └─→ ARCHITECTURE.md (diagrams + flows)
+│      ├─ System architecture
+│      ├─ Data flow diagrams
+│      ├─ Reasoning examples
+│      └─ Component interactions
+│
+├─ 📚 FULL REFERENCE DOCUMENTATION
+│  └─→ README.md (comprehensive guide)
+│      ├─ Complete setup
+│      ├─ API documentation
+│      ├─ Customization
+│      └─ Further reading
+│
+└─ 🧪 EXPLORE THE CODE
+   ├─→ backend/ontology/ecommerce-ontology.ttl
+   │   └─ OWL class definitions
+   ├─→ backend/ontology_layer/ontology_manager.py
+   │   └─ Reasoning implementation
+   ├─→ backend/semantic_layer/query_translator.py
+   │   └─ Both approaches compared
+   └─→ frontend/src/components/QueryComparison.tsx
+       └─ UI visualization
+
+═══════════════════════════════════════════════════════════════════════════════
+
+RECOMMENDED PATHS:
+
+PATH 1: QUICK DEMO (5 minutes)
+  START_HERE.md → setup.sh → start-demo.sh → browser
+
+PATH 2: UNDERSTAND FIRST (20 minutes)
+  PROJECT_SUMMARY.md → ARCHITECTURE.md → Run demo → DEMO_GUIDE.md
+
+PATH 3: FULL LEARNING (2 hours)
+  README.md → Explore code → Run demo → Modify ontology → See changes
+
+PATH 4: PRESENTATION PREP (30 minutes)
+  DEMO_GUIDE.md → ARCHITECTURE.md → Practice demo → Review Q&A
+
+═══════════════════════════════════════════════════════════════════════════════
+
+FILE SIZES & PURPOSE:
+
+START_HERE.md        (4.6K) - ★ Entry point, navigation guide
+PROJECT_SUMMARY.md   (8.2K) - ★ Overview, what/why/how
+QUICKSTART.md        (3.9K) - ★ Setup checklist, troubleshooting
+DEMO_GUIDE.md        (8.6K) - ★ Presentation script, talking points
+ARCHITECTURE.md      (18K)  - ★ Visual diagrams, flows, examples
+README.md            (9.8K) - ★ Complete reference documentation
+
+setup.sh             (5.4K) - Automated setup script
+start-demo.sh        (1.2K) - Start both backend and frontend
+
+═══════════════════════════════════════════════════════════════════════════════
+
+CORE INSIGHT (from any document):
+
+  Semantic Layer:  Query Translation + Business Rules in Code
+  Ontology Layer:  OWL Reasoning + Declarative Knowledge
+
+  Demo shows the difference with a real eCommerce use case!
+
+═══════════════════════════════════════════════════════════════════════════════
